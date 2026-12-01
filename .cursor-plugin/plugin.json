@@ -1,0 +1,16 @@
+{
+  "name": "productboard",
+  "displayName": "Productboard",
+  "description": "Connect your agent to Productboard: log customer feedback, search features, initiatives and specs, answer questions from your product data, and build from the current spec.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Productboard",
+    "email": "ecosystem@productboard.com"
+  },
+  "homepage": "https://developer.productboard.com/reference/mcp-server",
+  "repository": "https://github.com/productboard/productboard-plugin",
+  "license": "MIT",
+  "keywords": ["productboard", "mcp", "product-management", "feedback", "roadmap", "specs"],
+  "logo": "assets/logo.svg",
+  "mcpServers": "./mcp.json"
+}
