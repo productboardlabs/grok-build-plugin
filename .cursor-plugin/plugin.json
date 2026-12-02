@@ -8,7 +8,7 @@
     "email": "ecosystem@productboard.com"
   },
   "homepage": "https://developer.productboard.com/reference/mcp-server",
-  "repository": "https://github.com/productboard/productboard-plugin",
+  "repository": "https://github.com/productboardlabs/grok-build-plugin",
   "license": "MIT",
   "keywords": ["productboard", "mcp", "product-management", "feedback", "roadmap", "specs"],
   "logo": "assets/logo.svg",
